@@ -1,7 +1,5 @@
 # Simple Rule-Based Chatbot
 
-**Difficulty:** Easy
-
 ## Project Description
 Build a simple chatbot using Python that interacts with users through predefined rules, keywords, and conditional patterns.
 
